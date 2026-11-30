@@ -1,6 +1,6 @@
 # Privacy Policy — Spatial Scanner
 **Effective Date:** November 28, 2026  
-**Developer / Publisher:** Passthrough Studio (`Justme031`)
+**Publisher / Developer:** Passthrough Studio (`Maksym Denysenko`)
 ## Summary
 **Spatial Scanner** runs 100% locally on your Meta Quest headset. We do not collect personal information, run ads or analytics, or record your camera feed. Data only leaves your headset if you manually submit an optional in-app bug report.
 ## 1. Permissions & On-Device Processing
@@ -20,7 +20,7 @@ We do not sell, rent, or share user data with third parties, advertisers, or dat
 ## 5. Deleting Your Data & Revoking Permissions
 - **In-App Reset:** Open the floating menu → **Settings** → **Delete User Data** → **Yes, Erase**. This immediately erases all local progress and preferences, revokes headset permissions on HorizonOS, and restarts the app in a fresh state.
 - **System Settings:** You can also manage or revoke permissions anytime via **Settings → Quest Permissions** or Meta Horizon OS App Settings.
-- **Bug Report Deletion:** To request deletion of a previously submitted bug report, open an issue on this repository with the approximate date/time and category of your report.
+- **Bug Report Deletion:** To request deletion of a previously submitted bug report, email maksymdenysenkoo@gmail.com with the approximate date/time and category of your report, and we will delete it within 7 business days.
 ## 6. Children's Privacy
 Spatial Scanner does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your region).
 ## 7. Contact
